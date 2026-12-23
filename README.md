@@ -15,3 +15,7 @@ Demo / preview data shown for this project is synthetic/sample data for illustra
 
 ## Author
 Abdalmahmoud Adil Alnoor
+
+## Portfolio
+
+Project page: [School Management System by Abdalmahmoud Adil Alnoor Suliman](https://abdalmahmoud-adil.pages.dev/en/projects/school-management-system/) · [Arabic project page](https://abdalmahmoud-adil.pages.dev/ar/projects/school-management-system/) · [Portfolio](https://abdalmahmoud-adil.pages.dev/en/)

@@ -1,0 +1,2 @@
+matplotlib>=3.6
+# everything else is Python standard library (sqlite3, http.server)
